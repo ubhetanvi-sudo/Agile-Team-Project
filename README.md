@@ -1,5 +1,5 @@
 # Agile-Team-Project
-Solving Example 
-Kaveri College of Arts,Science and Commerce
-Tanvi Ubhe 
-TYBSc(CS)
+**Project:** Solving Example 
+**College:** Kaveri College of Arts,Science and Commerce
+**Name:** Tanvi Ubhe 
+**Class:** TYBSc(CS)

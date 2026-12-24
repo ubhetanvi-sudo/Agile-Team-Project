@@ -1,5 +1,5 @@
 # Agile-Team-Project
-Project: Solving Example 
+Solving Example 
 
 College: Kaveri College of Arts,Science and Commerce
 
